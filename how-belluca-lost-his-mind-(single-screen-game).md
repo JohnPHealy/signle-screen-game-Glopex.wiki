@@ -13,3 +13,4 @@ Setting: the main setting is the little office where Belluca works, it’s a mod
 
 Gameplay: this game is a simple platformer, the controls are very basic with WASD or arrowkeys to move and space to jump, it's possible to keep jumping on the walls to "climb them". In addition to platforms there is a timer and stress relieve mechanic, the timer represent your stress: when it reaches the top (13 seconds) you'll be sent back to the last checkpoint, those are represented by plant pots, standing next to a plant pot replenish your timer. the goal is to get to the end of the level.
 
+
